@@ -1,0 +1,8 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = true
+[remote "origin"]
+	url = 10.48.140.19:/data/repositories/e/nw/e4/a2/2d/890718332/995587158.git
+	fetch = +refs/*:refs/*
+	mirror = true
